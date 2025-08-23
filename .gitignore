@@ -6,3 +6,4 @@ package-lock.yml
 venv/
 *.DS_Store
 .env
+*.json
