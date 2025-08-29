@@ -8,8 +8,4 @@ venv/
 .env
 *.json
 .venv
-
-**/.venv/
-**/venv/
-**/ENV/
-**/env/
+.claude
